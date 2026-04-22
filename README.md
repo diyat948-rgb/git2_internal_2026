@@ -1,2 +1,1 @@
-# git2_internal_2026
-this is my internal repository
+#Git2 internal 2026
